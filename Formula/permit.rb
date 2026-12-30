@@ -11,6 +11,13 @@ class Permit < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://ghcr.io/v2/glutamate-dev/tap"
+    rebuild 1
+    manifest_sha256 "463601a90441e80fbb855fa9562d7e4903baa4dda9900bd41a619af37ac6d30e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "5a5cc8aefc5c40278492835ec029babeb8a160cad5a1b12b3e398d3a44555b61"
+  end
+
   depends_on "go" => :build
   depends_on :macos
 
