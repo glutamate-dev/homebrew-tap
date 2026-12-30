@@ -1,8 +1,8 @@
 class Permit < Formula
   desc "Let coding agents read AWS safely and ask before each change"
   homepage "https://github.com/glutamate-dev/permit"
-  url "https://github.com/glutamate-dev/permit/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "430ddea084f1a466417411fb57873a5f9a5f5d5ca72b959bba6bfb15718e30ad"
+  url "https://github.com/glutamate-dev/permit/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "2c8ba7325ee58bed415d4c916a4945e198fb9f7e9321b4dc8b3d405c31ce2aea"
   license "MIT"
   head "https://github.com/glutamate-dev/permit.git", branch: "main"
 
