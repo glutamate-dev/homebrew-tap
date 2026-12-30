@@ -13,9 +13,8 @@ class Permit < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/glutamate-dev/tap"
-    rebuild 1
-    manifest_sha256 "463601a90441e80fbb855fa9562d7e4903baa4dda9900bd41a619af37ac6d30e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "5a5cc8aefc5c40278492835ec029babeb8a160cad5a1b12b3e398d3a44555b61"
+    manifest_sha256 "8bcfa5934e2be9f5c3bad5b30787dd0a49bff391ec771ccc7bd7b950f46217f6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "8f21e891f7b0f90a6dd4a36a6b9fb40fa421d81b66cd905dd4c8aa9742a78b71"
   end
 
   depends_on "go" => :build
