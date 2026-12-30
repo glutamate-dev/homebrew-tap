@@ -6,6 +6,11 @@ class Permit < Formula
   license "MIT"
   head "https://github.com/glutamate-dev/permit.git", branch: "main"
 
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   depends_on "go" => :build
   depends_on :macos
 
